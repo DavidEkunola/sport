@@ -1,0 +1,5 @@
+{
+  "name": "SportyAI Booking Editor",
+  "description": "A high-performance betting slip optimizer inspired by SportyBet. Input your booking codes and use Gemini AI to automatically edit and optimize your selections for higher win probabilities or better value.",
+  "requestFramePermissions": []
+}
